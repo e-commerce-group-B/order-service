@@ -11,4 +11,4 @@ target/
 *.log
 .DS_Store
 .env
-*.md
+
